@@ -149,7 +149,7 @@ function App() {
       </section>
 
       <footer>
-        <p>Weather data by <a href="https://open-meteo.com/" target="_blank" rel="noreferrer">Open-Meteo</a></p>
+        <p>Weather data by <a href="https://open-meteo.com/" target="_blank" rel="noreferrer">Open-Meteo</a> · Deployed with AWS Amplify</p>
       </footer>
     </main>
   )
